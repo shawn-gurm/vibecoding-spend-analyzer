@@ -1,0 +1,1001 @@
+date,description,amount
+2025-07-04,Coffee shop,89.63
+2026-02-10,Subway pass,89.04
+2025-03-16,Groceries,52.08
+2026-01-03,Cafe latte,29.84
+2026-01-27,Groceries,25.86
+2025-07-21,Book store,55.28
+2025-08-22,Cafe latte,84.53
+2025-08-20,Game purchase,27.8
+2025-08-31,Coffee shop,47.14
+2025-03-23,Museum entry,33.58
+2025-09-10,Utilities,17.17
+2026-01-16,Groceries,36.95
+2025-04-05,Museum entry,25.09
+2025-04-10,Cafe latte,93.34
+2025-10-19,Bus ride,47.16
+2025-06-16,Game purchase,46.0
+2025-05-27,Movie ticket,74.07
+2025-07-17,Subway pass,56.82
+2025-03-29,Taxi fare,101.54
+2025-09-22,Bus ride,97.09
+2025-12-16,Movie ticket,27.29
+2025-09-19,Game purchase,79.51
+2025-07-05,Book store,33.62
+2025-12-24,Museum entry,52.84
+2025-05-10,Stationery,28.27
+2025-04-26,Pharmacy,91.3
+2025-10-03,Subway pass,95.57
+2025-10-26,Snack,47.34
+2025-03-06,Museum entry,103.64
+2026-01-23,Groceries,90.73
+2025-05-20,Movie ticket,36.99
+2025-07-13,Pharmacy,114.57
+2026-01-15,Uber trip,109.73
+2025-05-18,Museum entry,74.05
+2025-11-27,Game purchase,65.88
+2025-03-10,Groceries,40.59
+2025-08-05,Restaurant meal,105.75
+2025-12-16,Bus ride,30.8
+2025-04-05,Coffee shop,88.5
+2025-12-07,Subway pass,80.02
+2026-01-05,Taxi fare,64.5
+2026-02-17,Book store,111.65
+2026-02-07,Taxi fare,49.38
+2025-10-18,Streaming,108.2
+2025-08-21,Cafe latte,28.9
+2025-12-27,Groceries,67.59
+2026-01-18,Bus ride,10.84
+2025-03-17,Cafe latte,10.42
+2025-07-21,Movie ticket,62.91
+2025-12-18,Book store,65.86
+2025-09-25,Book store,94.69
+2025-10-07,Bus ride,13.89
+2025-03-28,Streaming,50.8
+2025-08-21,Coffee shop,49.81
+2025-11-30,Cafe latte,25.01
+2025-07-21,Book store,52.07
+2025-04-08,Book store,105.25
+2026-01-28,Utilities,14.0
+2025-06-30,Coffee shop,111.35
+2025-06-18,Train ticket,59.56
+2025-03-02,Pharmacy,21.84
+2025-10-19,Stationery,111.37
+2025-12-10,Streaming,84.35
+2025-06-20,Book store,24.81
+2025-04-01,Groceries,88.95
+2025-10-31,Movie ticket,8.39
+2025-04-11,Bus ride,115.39
+2026-02-09,Bus ride,72.42
+2025-12-17,Train ticket,16.59
+2026-01-12,Uber trip,72.36
+2025-12-15,Snack,79.74
+2025-08-08,Concert ticket,26.5
+2026-02-07,Taxi fare,49.0
+2025-04-07,Streaming,39.65
+2025-12-14,Snack,75.49
+2025-11-15,Coffee shop,65.67
+2025-04-05,Game purchase,112.16
+2025-10-11,Taxi fare,35.99
+2026-01-29,Museum entry,118.1
+2026-02-03,Groceries,37.68
+2025-04-24,Cafe latte,33.57
+2025-06-16,Taxi fare,35.61
+2025-07-14,Game purchase,83.28
+2025-03-27,Stationery,108.88
+2025-03-23,Snack,99.95
+2026-01-21,Restaurant meal,93.11
+2025-12-08,Game purchase,89.59
+2025-04-08,Utilities,3.64
+2025-09-06,Uber trip,6.73
+2025-08-05,Train ticket,17.47
+2025-06-16,Movie ticket,108.12
+2025-12-12,Bus ride,44.06
+2025-06-30,Utilities,90.56
+2025-03-13,Subway pass,106.07
+2025-09-27,Taxi fare,94.43
+2026-02-23,Taxi fare,21.21
+2025-10-27,Snack,104.98
+2025-10-22,Subway pass,98.45
+2025-06-25,Concert ticket,98.91
+2025-09-21,Bus ride,80.05
+2025-07-21,Concert ticket,104.06
+2025-11-30,Museum entry,49.46
+2025-07-12,Movie ticket,16.05
+2025-07-14,Uber trip,115.6
+2025-08-24,Coffee shop,72.6
+2025-11-17,Streaming,73.73
+2025-06-06,Snack,108.19
+2025-03-01,Movie ticket,85.78
+2026-02-04,Taxi fare,53.18
+2025-05-03,Museum entry,39.39
+2025-09-26,Museum entry,38.84
+2025-12-09,Streaming,84.42
+2025-09-11,Subway pass,51.9
+2025-09-24,Uber trip,69.37
+2025-10-07,Restaurant meal,36.21
+2026-02-09,Streaming,54.41
+2025-05-26,Uber trip,58.1
+2026-01-19,Restaurant meal,63.07
+2025-06-29,Movie ticket,98.66
+2025-05-15,Game purchase,97.27
+2025-10-30,Coffee shop,31.27
+2026-01-17,Snack,51.2
+2025-07-03,Train ticket,60.59
+2025-04-24,Bus ride,107.39
+2026-02-20,Book store,23.17
+2025-05-02,Pharmacy,68.0
+2026-02-05,Book store,96.67
+2025-11-14,Streaming,74.49
+2025-05-21,Utilities,54.89
+2025-07-05,Gift,32.96
+2025-07-01,Museum entry,59.44
+2025-07-25,Streaming,11.6
+2025-12-02,Taxi fare,41.96
+2025-09-13,Cafe latte,20.22
+2025-09-25,Subway pass,10.05
+2025-04-01,Museum entry,57.25
+2025-12-25,Train ticket,48.26
+2025-03-04,Groceries,47.19
+2025-10-01,Concert ticket,91.03
+2025-10-10,Train ticket,28.28
+2026-02-06,Pharmacy,48.19
+2025-05-05,Book store,101.26
+2026-02-03,Snack,72.05
+2025-05-09,Coffee shop,78.02
+2025-09-11,Book store,8.41
+2025-08-20,Game purchase,55.93
+2025-10-02,Stationery,90.86
+2025-12-02,Movie ticket,57.76
+2025-04-05,Restaurant meal,28.85
+2025-06-11,Coffee shop,114.08
+2025-05-04,Groceries,20.4
+2025-06-20,Pharmacy,68.77
+2025-05-25,Stationery,92.61
+2025-04-25,Cafe latte,115.85
+2025-09-09,Restaurant meal,70.16
+2026-02-17,Book store,11.43
+2025-08-02,Bus ride,84.42
+2025-08-25,Groceries,94.46
+2026-01-26,Stationery,10.6
+2025-11-06,Movie ticket,102.33
+2026-01-20,Snack,115.39
+2025-11-23,Book store,53.67
+2025-12-01,Museum entry,97.46
+2025-12-29,Gift,53.68
+2025-04-14,Concert ticket,102.58
+2025-10-24,Streaming,31.15
+2025-08-14,Stationery,5.87
+2025-07-11,Train ticket,27.42
+2026-02-23,Concert ticket,105.94
+2025-06-06,Museum entry,3.69
+2025-11-06,Cafe latte,87.11
+2025-11-07,Train ticket,78.39
+2025-06-22,Pharmacy,13.43
+2025-12-23,Book store,38.48
+2025-08-24,Streaming,67.53
+2026-02-23,Utilities,41.37
+2025-06-27,Stationery,38.53
+2025-11-30,Cafe latte,39.58
+2025-11-03,Subway pass,27.93
+2025-11-24,Museum entry,117.25
+2025-07-30,Movie ticket,100.33
+2025-03-08,Taxi fare,23.58
+2025-03-28,Taxi fare,7.85
+2025-11-07,Game purchase,77.45
+2025-10-27,Coffee shop,69.95
+2025-03-27,Gift,42.53
+2025-04-03,Streaming,15.91
+2026-01-17,Gift,11.2
+2025-12-14,Cafe latte,20.03
+2025-04-30,Movie ticket,119.29
+2026-01-11,Utilities,72.54
+2025-10-13,Uber trip,47.19
+2025-08-04,Museum entry,118.83
+2025-04-20,Groceries,115.31
+2025-04-11,Subway pass,33.6
+2025-04-08,Subway pass,22.92
+2026-02-16,Bus ride,50.5
+2025-07-26,Stationery,6.34
+2025-06-28,Streaming,10.86
+2025-06-10,Museum entry,80.19
+2026-01-26,Pharmacy,66.49
+2025-04-06,Taxi fare,99.63
+2025-12-30,Cafe latte,95.63
+2026-02-16,Streaming,17.11
+2025-11-12,Streaming,113.26
+2025-03-21,Gift,11.95
+2025-03-14,Stationery,73.44
+2025-12-20,Cafe latte,115.52
+2025-05-29,Restaurant meal,70.21
+2025-07-21,Utilities,79.05
+2025-11-07,Uber trip,53.72
+2025-08-18,Snack,43.39
+2025-08-16,Movie ticket,103.28
+2025-09-22,Gift,36.37
+2025-07-08,Snack,12.85
+2025-09-23,Movie ticket,116.5
+2025-03-28,Groceries,56.78
+2025-11-11,Uber trip,45.01
+2025-12-07,Pharmacy,26.42
+2026-02-21,Taxi fare,53.98
+2026-01-17,Pharmacy,5.89
+2025-03-08,Subway pass,39.01
+2025-04-28,Pharmacy,28.9
+2025-05-18,Pharmacy,78.61
+2025-07-18,Stationery,62.29
+2025-07-03,Gift,117.68
+2025-06-06,Utilities,19.5
+2025-09-29,Bus ride,34.96
+2025-03-02,Museum entry,33.89
+2025-12-22,Concert ticket,100.9
+2025-11-03,Book store,54.97
+2025-12-04,Concert ticket,67.35
+2025-06-05,Gift,112.11
+2025-09-27,Uber trip,47.5
+2025-09-12,Restaurant meal,90.0
+2025-03-19,Book store,60.7
+2025-08-17,Uber trip,115.93
+2025-10-20,Snack,14.22
+2026-01-30,Cafe latte,50.67
+2025-07-14,Bus ride,57.67
+2026-01-27,Museum entry,83.89
+2025-11-29,Restaurant meal,102.65
+2025-11-05,Stationery,76.15
+2026-01-18,Groceries,10.54
+2025-10-09,Game purchase,90.25
+2026-02-19,Coffee shop,54.63
+2025-03-29,Movie ticket,7.9
+2025-05-14,Concert ticket,46.54
+2026-02-13,Uber trip,50.92
+2026-01-07,Subway pass,23.07
+2025-11-10,Utilities,82.77
+2025-07-09,Subway pass,56.69
+2025-10-25,Stationery,80.85
+2025-10-13,Museum entry,21.06
+2025-10-04,Museum entry,37.65
+2025-06-10,Streaming,101.82
+2025-09-12,Gift,15.03
+2026-02-22,Museum entry,37.27
+2026-02-01,Movie ticket,117.41
+2026-02-15,Stationery,3.45
+2025-07-25,Groceries,90.06
+2025-06-21,Uber trip,96.73
+2026-02-01,Uber trip,31.95
+2026-01-25,Bus ride,108.65
+2025-03-18,Restaurant meal,95.16
+2025-07-30,Game purchase,13.09
+2025-05-07,Streaming,23.14
+2025-07-18,Museum entry,61.46
+2025-11-02,Taxi fare,109.9
+2025-10-26,Concert ticket,97.0
+2025-06-24,Cafe latte,91.11
+2025-09-19,Utilities,45.48
+2025-10-19,Restaurant meal,65.55
+2026-01-21,Concert ticket,71.19
+2025-10-28,Movie ticket,81.79
+2025-12-13,Groceries,106.4
+2025-04-02,Museum entry,28.51
+2025-04-29,Stationery,78.79
+2025-08-03,Bus ride,113.69
+2025-12-01,Pharmacy,13.92
+2026-02-07,Train ticket,55.8
+2025-05-19,Utilities,89.72
+2026-01-10,Pharmacy,100.46
+2025-09-06,Stationery,6.34
+2025-06-29,Train ticket,54.75
+2025-09-05,Movie ticket,117.76
+2025-06-06,Movie ticket,49.28
+2025-06-17,Snack,13.27
+2025-07-03,Coffee shop,94.95
+2025-12-09,Uber trip,26.61
+2025-06-28,Uber trip,27.87
+2025-12-31,Game purchase,95.17
+2025-05-14,Restaurant meal,103.36
+2025-05-29,Uber trip,31.95
+2025-08-31,Coffee shop,17.99
+2025-05-29,Uber trip,40.54
+2025-10-02,Movie ticket,17.39
+2025-09-02,Coffee shop,58.46
+2026-01-09,Snack,61.7
+2026-01-24,Groceries,37.94
+2025-09-22,Coffee shop,119.83
+2025-10-14,Pharmacy,60.11
+2025-05-15,Coffee shop,40.35
+2026-01-19,Cafe latte,34.81
+2025-11-27,Streaming,119.37
+2025-10-07,Streaming,61.9
+2026-01-28,Coffee shop,102.7
+2025-06-25,Train ticket,55.56
+2025-09-21,Stationery,99.72
+2025-08-08,Pharmacy,39.22
+2026-02-15,Concert ticket,114.55
+2025-04-13,Pharmacy,13.22
+2025-09-07,Snack,13.85
+2025-12-13,Uber trip,9.55
+2026-02-04,Movie ticket,50.77
+2026-01-02,Pharmacy,116.29
+2025-11-15,Concert ticket,14.67
+2025-06-23,Subway pass,79.67
+2025-09-05,Restaurant meal,101.83
+2025-10-06,Restaurant meal,69.96
+2026-02-19,Groceries,111.67
+2026-02-23,Movie ticket,23.7
+2025-06-01,Concert ticket,43.75
+2025-04-05,Uber trip,79.74
+2025-11-27,Bus ride,13.28
+2025-08-22,Train ticket,51.83
+2025-08-14,Taxi fare,39.12
+2026-01-11,Coffee shop,20.78
+2026-02-02,Coffee shop,34.47
+2025-09-29,Gift,73.83
+2025-04-28,Game purchase,91.21
+2026-02-11,Streaming,15.53
+2025-03-24,Utilities,80.89
+2025-03-29,Train ticket,118.17
+2025-06-17,Cafe latte,37.92
+2025-05-01,Taxi fare,36.51
+2025-05-29,Snack,90.27
+2025-06-26,Train ticket,65.08
+2025-03-22,Movie ticket,49.16
+2025-04-09,Pharmacy,56.52
+2025-09-24,Museum entry,52.94
+2025-03-11,Stationery,16.03
+2026-01-11,Game purchase,96.66
+2025-04-24,Stationery,12.86
+2025-11-24,Train ticket,71.69
+2025-08-21,Snack,104.79
+2025-04-09,Taxi fare,94.05
+2025-08-26,Groceries,62.42
+2025-05-14,Game purchase,30.26
+2025-05-18,Game purchase,22.89
+2026-01-16,Cafe latte,114.28
+2025-12-22,Gift,91.15
+2026-01-14,Utilities,78.05
+2025-04-04,Concert ticket,20.24
+2025-07-19,Gift,76.69
+2025-08-06,Restaurant meal,62.11
+2025-09-05,Gift,6.92
+2025-04-16,Movie ticket,78.25
+2025-03-22,Gift,70.69
+2025-08-12,Utilities,79.09
+2025-04-01,Utilities,20.23
+2025-08-23,Pharmacy,97.79
+2025-03-21,Groceries,78.42
+2025-11-24,Train ticket,118.94
+2025-07-23,Taxi fare,46.31
+2026-02-11,Gift,93.5
+2025-04-18,Restaurant meal,10.24
+2026-01-31,Stationery,32.11
+2026-02-03,Taxi fare,12.08
+2026-01-30,Taxi fare,38.95
+2025-04-13,Book store,72.42
+2025-08-16,Museum entry,46.76
+2026-02-07,Uber trip,13.48
+2025-09-02,Utilities,45.01
+2025-08-22,Game purchase,114.26
+2025-05-10,Book store,29.12
+2025-04-21,Bus ride,37.26
+2026-01-11,Restaurant meal,105.48
+2025-05-23,Uber trip,46.76
+2025-05-24,Uber trip,97.56
+2026-02-10,Pharmacy,50.78
+2025-10-16,Train ticket,74.24
+2025-10-27,Uber trip,30.6
+2025-12-18,Taxi fare,82.2
+2025-09-12,Gift,92.91
+2026-01-04,Book store,98.48
+2025-11-02,Taxi fare,8.63
+2025-11-20,Museum entry,112.28
+2025-05-22,Restaurant meal,12.36
+2025-05-15,Streaming,108.87
+2025-06-22,Pharmacy,113.7
+2025-09-29,Stationery,111.83
+2025-06-29,Snack,61.49
+2025-03-15,Pharmacy,46.55
+2026-01-27,Movie ticket,101.1
+2025-07-25,Game purchase,18.67
+2025-10-27,Book store,91.66
+2025-04-10,Utilities,3.12
+2025-05-16,Restaurant meal,27.84
+2025-06-30,Pharmacy,93.7
+2025-10-01,Movie ticket,8.11
+2025-11-11,Pharmacy,15.53
+2025-05-13,Groceries,70.07
+2025-08-28,Streaming,2.68
+2026-02-04,Uber trip,51.45
+2025-04-04,Groceries,117.02
+2025-03-23,Snack,105.12
+2025-03-09,Stationery,32.3
+2026-01-31,Movie ticket,43.01
+2025-08-18,Groceries,88.88
+2025-08-21,Bus ride,43.9
+2025-11-01,Train ticket,117.75
+2025-10-21,Subway pass,9.91
+2025-06-11,Restaurant meal,26.19
+2025-11-19,Restaurant meal,112.17
+2025-03-19,Utilities,58.12
+2025-03-25,Taxi fare,44.44
+2025-09-05,Concert ticket,17.13
+2025-09-14,Gift,89.84
+2025-11-10,Game purchase,60.8
+2025-04-12,Museum entry,33.84
+2025-06-01,Pharmacy,53.1
+2025-08-15,Concert ticket,14.56
+2025-10-05,Concert ticket,54.9
+2025-03-22,Train ticket,43.81
+2025-07-19,Museum entry,119.78
+2025-09-24,Coffee shop,81.36
+2026-02-11,Museum entry,96.63
+2026-01-06,Bus ride,19.28
+2025-06-29,Pharmacy,17.33
+2025-12-16,Concert ticket,47.49
+2025-10-17,Groceries,20.53
+2025-04-09,Concert ticket,54.66
+2025-08-08,Uber trip,45.62
+2025-03-14,Game purchase,115.36
+2025-12-13,Train ticket,63.34
+2026-02-24,Restaurant meal,93.56
+2025-07-25,Book store,119.57
+2025-04-07,Book store,16.91
+2025-10-14,Book store,108.09
+2025-04-03,Restaurant meal,80.97
+2026-02-22,Concert ticket,102.54
+2025-05-02,Taxi fare,62.28
+2025-11-08,Subway pass,30.32
+2025-09-05,Restaurant meal,67.6
+2025-04-14,Utilities,17.75
+2025-11-01,Restaurant meal,49.28
+2025-04-07,Gift,99.24
+2025-10-17,Taxi fare,77.97
+2025-12-08,Utilities,42.98
+2025-03-29,Subway pass,53.33
+2025-05-24,Groceries,20.48
+2025-06-24,Taxi fare,112.33
+2025-04-10,Museum entry,107.65
+2025-12-08,Game purchase,77.12
+2026-01-09,Game purchase,75.94
+2025-12-29,Groceries,77.82
+2026-01-04,Subway pass,79.9
+2025-03-15,Museum entry,7.34
+2025-12-21,Coffee shop,113.95
+2025-09-30,Game purchase,92.62
+2025-12-05,Snack,106.96
+2026-02-14,Concert ticket,59.25
+2026-02-16,Stationery,55.79
+2025-11-03,Cafe latte,54.15
+2025-05-13,Book store,42.47
+2025-08-24,Concert ticket,88.77
+2025-11-19,Book store,91.88
+2025-05-02,Restaurant meal,30.9
+2025-04-19,Streaming,31.63
+2026-01-10,Restaurant meal,113.58
+2025-05-21,Book store,115.62
+2025-06-06,Museum entry,87.23
+2025-10-26,Train ticket,119.53
+2025-04-16,Stationery,60.94
+2025-07-02,Utilities,56.22
+2025-03-26,Uber trip,43.97
+2026-01-29,Streaming,72.71
+2025-04-25,Stationery,65.56
+2025-09-04,Book store,106.19
+2025-03-27,Stationery,7.82
+2025-04-07,Taxi fare,67.5
+2025-12-07,Utilities,55.42
+2025-04-30,Museum entry,82.45
+2025-08-21,Bus ride,48.78
+2025-11-16,Game purchase,25.89
+2025-03-20,Utilities,7.23
+2025-11-21,Taxi fare,96.97
+2025-11-19,Book store,73.74
+2025-08-11,Taxi fare,111.94
+2025-08-01,Train ticket,118.9
+2025-11-28,Museum entry,99.82
+2025-03-09,Utilities,37.73
+2025-09-30,Concert ticket,81.67
+2025-07-14,Movie ticket,72.64
+2025-05-27,Bus ride,71.06
+2025-07-03,Book store,99.05
+2025-04-26,Groceries,113.91
+2025-10-01,Bus ride,54.32
+2025-09-27,Train ticket,83.63
+2025-11-21,Pharmacy,85.43
+2026-02-03,Uber trip,40.69
+2025-05-28,Utilities,46.78
+2025-08-29,Utilities,42.72
+2025-07-05,Museum entry,59.39
+2025-07-31,Museum entry,37.57
+2025-11-06,Game purchase,83.6
+2025-07-19,Streaming,43.48
+2025-12-04,Movie ticket,69.88
+2025-05-14,Gift,98.66
+2025-04-10,Movie ticket,36.3
+2025-11-01,Streaming,79.58
+2025-07-17,Subway pass,99.78
+2025-12-26,Game purchase,15.33
+2025-11-27,Subway pass,8.46
+2025-09-28,Subway pass,8.67
+2025-05-10,Streaming,14.31
+2025-05-20,Groceries,117.4
+2025-06-11,Gift,58.6
+2025-03-31,Concert ticket,36.04
+2025-03-20,Groceries,29.79
+2025-05-30,Train ticket,106.16
+2025-06-04,Snack,95.09
+2025-12-16,Movie ticket,3.59
+2026-01-23,Restaurant meal,35.94
+2025-10-26,Book store,102.5
+2025-08-17,Game purchase,97.54
+2025-06-04,Train ticket,78.67
+2025-12-16,Restaurant meal,95.42
+2026-01-22,Subway pass,74.29
+2025-04-14,Gift,63.05
+2025-05-11,Pharmacy,24.21
+2025-03-04,Stationery,112.46
+2025-07-15,Streaming,30.17
+2025-12-19,Concert ticket,70.94
+2026-02-18,Restaurant meal,79.31
+2025-10-25,Bus ride,80.96
+2025-11-13,Game purchase,50.14
+2025-07-30,Movie ticket,77.55
+2025-05-08,Museum entry,28.45
+2026-01-05,Book store,55.96
+2025-10-28,Streaming,84.98
+2025-12-31,Subway pass,82.44
+2026-02-24,Groceries,54.99
+2025-04-27,Movie ticket,110.28
+2025-06-12,Groceries,108.59
+2025-11-22,Subway pass,41.05
+2025-12-24,Pharmacy,82.43
+2025-10-15,Pharmacy,108.12
+2025-09-29,Snack,18.0
+2025-10-23,Utilities,9.28
+2025-03-02,Movie ticket,49.02
+2025-10-03,Uber trip,11.08
+2025-03-31,Movie ticket,66.09
+2025-09-26,Snack,6.23
+2026-01-25,Subway pass,92.48
+2025-09-12,Stationery,119.16
+2026-02-13,Gift,46.64
+2025-12-01,Taxi fare,16.44
+2025-06-23,Utilities,17.46
+2025-10-24,Coffee shop,117.47
+2025-06-26,Utilities,47.06
+2025-07-20,Train ticket,43.17
+2026-02-02,Bus ride,6.29
+2025-03-09,Utilities,92.51
+2025-12-30,Subway pass,10.41
+2026-02-24,Snack,72.74
+2025-09-22,Cafe latte,89.51
+2025-03-29,Book store,65.92
+2025-06-28,Uber trip,119.23
+2026-02-08,Museum entry,72.76
+2025-05-13,Game purchase,37.96
+2025-04-01,Train ticket,37.81
+2025-03-25,Train ticket,67.81
+2025-08-11,Streaming,94.83
+2025-09-09,Gift,20.03
+2025-06-24,Uber trip,58.14
+2025-03-30,Game purchase,97.18
+2025-05-08,Gift,67.98
+2025-08-17,Book store,32.46
+2025-04-17,Snack,102.04
+2026-02-08,Bus ride,34.04
+2025-12-26,Coffee shop,24.61
+2025-08-18,Train ticket,27.04
+2025-06-06,Movie ticket,27.39
+2026-02-20,Snack,109.95
+2025-12-08,Train ticket,110.03
+2025-11-29,Concert ticket,47.23
+2025-11-18,Concert ticket,33.23
+2025-10-27,Gift,14.09
+2025-09-28,Game purchase,46.06
+2025-05-14,Groceries,104.03
+2025-12-25,Restaurant meal,67.51
+2025-08-16,Stationery,20.41
+2025-07-04,Train ticket,69.45
+2026-02-14,Utilities,79.42
+2025-11-06,Concert ticket,92.19
+2025-08-28,Gift,22.27
+2025-11-06,Subway pass,87.14
+2025-03-31,Uber trip,118.86
+2026-02-06,Coffee shop,113.56
+2026-01-17,Coffee shop,50.96
+2025-03-05,Bus ride,85.59
+2025-03-31,Uber trip,56.08
+2025-11-28,Gift,4.35
+2025-07-19,Pharmacy,4.47
+2026-02-21,Movie ticket,61.51
+2025-04-19,Book store,15.07
+2025-11-25,Subway pass,25.05
+2025-09-20,Concert ticket,33.91
+2025-10-22,Restaurant meal,115.22
+2025-04-11,Subway pass,37.75
+2025-09-10,Coffee shop,50.12
+2026-02-23,Pharmacy,77.32
+2025-10-09,Bus ride,61.23
+2025-04-18,Museum entry,117.34
+2026-02-18,Cafe latte,27.34
+2025-04-08,Stationery,7.97
+2025-03-17,Museum entry,68.71
+2025-06-15,Taxi fare,4.34
+2025-08-01,Train ticket,111.64
+2025-09-16,Uber trip,30.76
+2025-05-11,Streaming,91.28
+2025-08-25,Groceries,90.09
+2025-04-08,Coffee shop,53.86
+2025-12-30,Museum entry,92.86
+2025-07-18,Stationery,5.98
+2025-12-09,Gift,29.31
+2025-12-25,Gift,24.32
+2025-07-30,Pharmacy,93.23
+2025-05-18,Bus ride,12.14
+2025-08-10,Book store,89.41
+2025-08-05,Movie ticket,13.25
+2025-04-22,Stationery,91.96
+2025-10-16,Bus ride,24.52
+2025-08-29,Pharmacy,5.59
+2025-08-14,Groceries,72.77
+2025-09-15,Pharmacy,36.79
+2025-07-03,Groceries,108.86
+2025-07-16,Train ticket,22.42
+2025-04-02,Concert ticket,60.44
+2025-08-01,Train ticket,34.93
+2025-07-05,Pharmacy,44.93
+2025-10-21,Utilities,74.96
+2025-09-19,Cafe latte,38.3
+2025-08-16,Museum entry,47.14
+2026-01-28,Stationery,53.1
+2026-02-19,Taxi fare,40.18
+2025-09-20,Train ticket,39.42
+2026-01-19,Concert ticket,88.85
+2025-08-14,Utilities,94.38
+2025-09-18,Stationery,98.44
+2025-06-11,Movie ticket,112.02
+2025-10-23,Uber trip,5.66
+2026-02-18,Train ticket,96.23
+2025-05-11,Snack,81.57
+2025-05-18,Game purchase,32.19
+2026-01-01,Gift,11.19
+2025-11-15,Utilities,49.59
+2025-09-01,Utilities,6.82
+2026-01-31,Coffee shop,92.85
+2025-03-23,Game purchase,78.52
+2025-10-07,Stationery,115.97
+2025-06-22,Coffee shop,14.09
+2025-10-24,Train ticket,46.46
+2025-11-03,Taxi fare,119.73
+2025-04-13,Restaurant meal,51.38
+2025-08-23,Cafe latte,43.43
+2025-08-26,Book store,63.73
+2026-02-20,Pharmacy,53.98
+2025-03-23,Stationery,10.39
+2026-01-26,Coffee shop,102.28
+2025-07-03,Cafe latte,111.77
+2025-12-12,Uber trip,21.32
+2025-09-24,Gift,29.74
+2025-10-08,Subway pass,77.76
+2025-06-10,Pharmacy,89.14
+2025-03-03,Utilities,52.97
+2026-02-24,Subway pass,35.21
+2025-11-30,Groceries,14.46
+2025-10-21,Taxi fare,40.8
+2025-11-06,Restaurant meal,81.31
+2025-09-17,Museum entry,48.17
+2025-10-21,Restaurant meal,43.86
+2025-12-28,Taxi fare,110.45
+2025-07-01,Cafe latte,39.3
+2026-02-19,Movie ticket,24.01
+2025-12-31,Uber trip,48.14
+2025-06-04,Uber trip,47.59
+2026-01-25,Utilities,83.98
+2025-07-26,Uber trip,22.11
+2025-10-17,Subway pass,39.46
+2025-11-04,Restaurant meal,114.34
+2025-12-13,Subway pass,98.29
+2025-09-29,Gift,82.95
+2025-12-15,Gift,22.15
+2025-07-19,Cafe latte,36.82
+2025-10-21,Uber trip,36.42
+2025-12-19,Utilities,62.52
+2025-09-04,Restaurant meal,93.58
+2025-10-04,Snack,66.7
+2025-03-17,Cafe latte,37.48
+2025-04-14,Stationery,43.46
+2025-06-30,Pharmacy,93.64
+2026-01-07,Uber trip,83.47
+2025-06-14,Book store,74.9
+2025-11-28,Bus ride,69.48
+2025-08-13,Museum entry,65.81
+2025-11-19,Concert ticket,69.8
+2025-09-27,Cafe latte,115.63
+2025-05-04,Restaurant meal,104.38
+2025-08-12,Subway pass,19.68
+2025-12-21,Train ticket,60.01
+2025-04-08,Streaming,46.58
+2025-07-21,Snack,63.08
+2025-08-15,Streaming,114.15
+2025-10-21,Coffee shop,88.38
+2025-09-20,Movie ticket,95.99
+2025-11-09,Train ticket,99.42
+2025-08-20,Concert ticket,99.83
+2025-08-23,Uber trip,102.66
+2025-10-22,Coffee shop,14.2
+2025-05-20,Coffee shop,111.71
+2025-10-06,Gift,2.58
+2025-08-02,Subway pass,106.15
+2025-09-01,Taxi fare,13.47
+2026-01-27,Movie ticket,46.19
+2025-08-04,Bus ride,49.07
+2026-02-24,Train ticket,79.52
+2025-04-09,Coffee shop,27.58
+2026-02-12,Uber trip,29.08
+2025-08-23,Pharmacy,3.45
+2025-10-31,Snack,84.05
+2025-04-22,Cafe latte,47.51
+2025-08-01,Restaurant meal,45.69
+2025-05-08,Train ticket,93.38
+2025-03-05,Bus ride,64.83
+2025-06-18,Train ticket,43.76
+2025-10-13,Train ticket,74.89
+2025-05-11,Bus ride,107.85
+2025-08-27,Groceries,88.28
+2025-07-05,Stationery,95.45
+2026-01-02,Movie ticket,31.66
+2026-02-01,Movie ticket,102.13
+2025-11-16,Game purchase,63.34
+2025-03-28,Train ticket,37.23
+2025-07-02,Train ticket,47.84
+2025-03-07,Utilities,10.84
+2025-12-17,Concert ticket,18.01
+2025-05-28,Stationery,66.7
+2025-04-04,Pharmacy,4.46
+2025-03-31,Restaurant meal,27.85
+2025-11-12,Utilities,36.16
+2025-04-12,Gift,84.96
+2025-04-10,Taxi fare,12.32
+2025-09-17,Subway pass,65.53
+2025-07-01,Restaurant meal,84.59
+2025-10-09,Cafe latte,12.63
+2025-03-29,Snack,74.44
+2025-05-10,Game purchase,16.53
+2025-08-25,Cafe latte,60.83
+2025-07-16,Game purchase,46.19
+2025-10-06,Coffee shop,41.86
+2025-12-21,Museum entry,10.0
+2025-09-01,Snack,55.99
+2025-05-25,Snack,103.47
+2025-04-22,Game purchase,32.48
+2025-03-02,Cafe latte,89.54
+2025-10-28,Coffee shop,31.23
+2025-05-31,Streaming,110.63
+2026-01-30,Groceries,96.87
+2025-09-30,Book store,40.31
+2025-12-18,Concert ticket,99.55
+2025-03-27,Movie ticket,61.49
+2025-03-24,Subway pass,97.01
+2025-07-23,Pharmacy,105.55
+2025-10-20,Concert ticket,12.65
+2025-12-14,Restaurant meal,26.08
+2025-09-05,Museum entry,31.0
+2025-12-05,Book store,88.56
+2025-09-26,Subway pass,3.25
+2026-01-20,Cafe latte,66.13
+2026-01-31,Restaurant meal,2.67
+2025-11-27,Stationery,14.71
+2025-03-31,Train ticket,60.31
+2025-06-27,Taxi fare,13.43
+2025-04-13,Stationery,56.37
+2025-09-18,Groceries,18.19
+2025-10-09,Groceries,69.22
+2025-08-09,Subway pass,36.77
+2025-07-18,Stationery,39.87
+2025-05-09,Bus ride,113.37
+2025-10-17,Cafe latte,14.91
+2025-11-30,Stationery,50.27
+2025-10-24,Game purchase,55.6
+2026-02-15,Movie ticket,13.12
+2025-08-15,Museum entry,7.24
+2025-08-30,Bus ride,86.06
+2025-08-01,Utilities,8.25
+2025-09-24,Game purchase,6.15
+2025-07-06,Utilities,90.4
+2025-05-11,Snack,14.47
+2025-06-22,Coffee shop,9.75
+2025-09-07,Subway pass,99.28
+2025-04-08,Groceries,71.37
+2026-01-25,Coffee shop,25.74
+2025-08-17,Book store,13.31
+2025-03-26,Coffee shop,113.22
+2025-09-19,Uber trip,53.4
+2025-10-05,Pharmacy,47.47
+2025-06-04,Taxi fare,27.73
+2025-05-16,Concert ticket,54.91
+2025-07-04,Groceries,75.25
+2025-12-07,Streaming,50.91
+2025-09-13,Pharmacy,12.81
+2025-11-25,Train ticket,25.94
+2025-09-12,Uber trip,95.89
+2025-11-04,Streaming,66.48
+2025-09-15,Museum entry,61.53
+2025-12-31,Game purchase,5.56
+2025-07-22,Bus ride,107.75
+2025-12-25,Snack,64.71
+2026-01-31,Subway pass,14.27
+2025-03-29,Taxi fare,65.21
+2025-09-15,Uber trip,101.96
+2025-12-29,Game purchase,23.19
+2025-03-15,Concert ticket,109.89
+2025-12-14,Museum entry,68.72
+2025-05-29,Train ticket,66.2
+2025-06-28,Pharmacy,13.11
+2025-03-01,Bus ride,64.36
+2025-05-06,Museum entry,26.17
+2025-08-13,Game purchase,110.46
+2026-02-24,Coffee shop,19.86
+2025-09-03,Bus ride,101.96
+2026-02-03,Restaurant meal,85.28
+2025-08-02,Utilities,14.37
+2025-10-10,Game purchase,117.16
+2025-12-13,Stationery,22.97
+2025-05-29,Game purchase,80.7
+2025-07-29,Stationery,88.74
+2026-02-23,Subway pass,88.14
+2026-01-03,Utilities,6.3
+2025-12-15,Museum entry,28.46
+2025-04-09,Snack,19.03
+2025-05-25,Taxi fare,117.93
+2025-07-14,Restaurant meal,54.98
+2025-08-27,Subway pass,83.95
+2025-03-25,Movie ticket,87.15
+2025-05-25,Gift,88.58
+2025-08-27,Gift,106.11
+2025-12-21,Pharmacy,99.88
+2025-03-18,Subway pass,55.53
+2025-04-23,Movie ticket,39.95
+2025-09-09,Restaurant meal,22.49
+2025-04-17,Bus ride,66.78
+2025-11-03,Museum entry,118.27
+2025-05-24,Snack,113.24
+2025-08-17,Book store,8.79
+2025-12-09,Subway pass,50.59
+2025-04-19,Concert ticket,37.44
+2025-11-07,Snack,69.68
+2025-10-05,Bus ride,44.9
+2026-01-15,Restaurant meal,99.31
+2025-06-14,Book store,13.9
+2025-10-29,Taxi fare,117.3
+2025-10-28,Restaurant meal,94.72
+2025-12-04,Stationery,13.21
+2025-09-12,Book store,46.09
+2025-07-13,Game purchase,54.88
+2025-07-16,Gift,33.45
+2026-02-05,Cafe latte,90.89
+2025-12-03,Coffee shop,81.01
+2025-04-01,Utilities,29.23
+2025-11-30,Utilities,51.69
+2025-10-30,Utilities,106.09
+2025-03-18,Movie ticket,48.89
+2025-10-16,Bus ride,114.04
+2025-06-07,Subway pass,116.73
+2026-02-13,Bus ride,52.25
+2026-01-16,Book store,119.68
+2025-04-04,Uber trip,32.8
+2025-12-08,Snack,67.87
+2025-03-07,Concert ticket,63.56
+2025-05-15,Pharmacy,51.2
+2025-04-21,Coffee shop,68.62
+2025-09-27,Museum entry,105.92
+2025-12-18,Streaming,79.44
+2025-09-23,Pharmacy,22.73
+2026-02-19,Uber trip,74.02
+2025-08-17,Pharmacy,49.01
+2025-07-16,Bus ride,90.13
+2025-08-03,Movie ticket,42.2
+2026-02-20,Concert ticket,101.53
+2025-10-13,Cafe latte,18.29
+2026-01-04,Concert ticket,88.13
+2025-09-25,Cafe latte,54.4
+2025-03-29,Utilities,104.39
+2025-11-15,Bus ride,39.06
+2025-11-24,Book store,94.21
+2025-06-11,Cafe latte,25.15
+2025-03-26,Cafe latte,6.39
+2025-10-24,Game purchase,34.69
+2025-07-02,Pharmacy,82.54
+2025-05-30,Streaming,72.3
+2025-08-24,Utilities,67.28
+2026-02-16,Taxi fare,90.5
+2025-03-26,Restaurant meal,5.73
+2025-06-18,Uber trip,94.13
+2025-07-16,Subway pass,82.13
+2026-02-13,Utilities,4.86
+2026-01-26,Snack,109.6
+2025-06-23,Uber trip,96.6
+2025-08-04,Museum entry,97.1
+2025-08-26,Streaming,107.72
+2025-08-02,Stationery,28.14
+2025-11-17,Utilities,14.52
+2026-01-06,Museum entry,78.56
+2025-11-02,Concert ticket,82.92
+2026-01-22,Restaurant meal,118.63
+2026-01-28,Concert ticket,33.18
+2025-07-02,Game purchase,20.12
+2025-08-11,Groceries,49.98
+2025-07-30,Bus ride,79.51
+2025-03-19,Streaming,50.04
+2025-06-22,Taxi fare,87.87
+2025-05-27,Stationery,62.11
+2025-05-05,Taxi fare,13.97
+2025-06-02,Museum entry,92.14
+2025-06-23,Movie ticket,28.61
+2025-08-17,Streaming,95.1
+2025-10-24,Concert ticket,71.3
+2026-01-19,Snack,8.81
+2025-11-12,Snack,107.01
+2025-09-28,Snack,64.76
+2025-06-11,Cafe latte,18.64
+2025-10-21,Streaming,118.5
+2025-06-01,Taxi fare,103.83
+2025-05-30,Snack,41.58
+2025-07-19,Movie ticket,3.05
+2025-05-21,Subway pass,70.21
+2025-10-09,Pharmacy,17.71
+2025-10-31,Gift,52.91
+2025-06-11,Pharmacy,6.93
+2025-11-27,Movie ticket,107.31
+2026-01-15,Bus ride,82.02
+2025-08-24,Subway pass,83.99
+2025-11-13,Game purchase,14.57
+2025-03-24,Game purchase,10.17
+2025-11-22,Concert ticket,56.07
+2025-05-08,Streaming,106.84
+2025-06-05,Streaming,44.71
+2025-06-23,Train ticket,4.75
+2025-12-27,Subway pass,88.75
+2026-01-28,Bus ride,45.57
+2025-07-09,Snack,105.49
+2026-02-02,Groceries,119.37
+2025-04-29,Coffee shop,8.17
+2025-12-06,Gift,47.18
+2025-06-14,Streaming,84.97
+2025-04-21,Restaurant meal,51.95
+2025-05-10,Museum entry,73.66
+2026-01-11,Pharmacy,62.61
+2025-04-24,Restaurant meal,15.9
+2025-07-13,Book store,74.06
+2025-07-30,Taxi fare,85.15
+2025-06-15,Bus ride,66.91
+2025-03-07,Stationery,30.05
+2026-02-06,Coffee shop,100.64
+2025-11-17,Book store,114.06
+2026-01-24,Coffee shop,108.81
+2025-07-30,Train ticket,118.67
+2025-05-29,Streaming,8.38
+2026-02-10,Restaurant meal,44.83
+2025-04-18,Streaming,89.28
+2026-02-03,Coffee shop,102.61
+2025-10-11,Taxi fare,44.51
+2025-08-23,Movie ticket,46.28
+2025-10-20,Bus ride,49.59
+2025-10-31,Streaming,83.56
+2026-02-20,Book store,15.78
+2025-12-28,Cafe latte,14.69
+2025-06-01,Utilities,82.21
+2026-02-14,Stationery,74.33
+2025-04-27,Train ticket,110.65
+2025-07-12,Gift,7.9
+2026-02-11,Movie ticket,85.29
+2026-02-16,Taxi fare,63.49
+2025-07-06,Snack,80.25
+2026-01-23,Stationery,80.49
+2025-12-11,Book store,101.09
+2025-05-20,Coffee shop,78.1
+2025-04-08,Gift,104.66
+2025-07-21,Stationery,30.8
+2026-01-24,Groceries,28.67
+2025-04-10,Gift,98.51
+2025-10-16,Gift,96.65
+2025-04-30,Snack,55.03
+2025-09-28,Pharmacy,14.56
+2025-04-16,Groceries,67.02
